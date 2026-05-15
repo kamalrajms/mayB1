@@ -1,22 +1,34 @@
 import React from "react";
 import Greeting from "./Greeting";
+import Destructuring from "./Destructuring";
 
 export default function App() {
+  const name1 = "Chandru";
+  const job1 = "Photographer";
+  const place1 = "salem";
+
+  const name2 = "Anas";
+  const job2 = "Data Analyst";
+  const place2 = "karur";
+
+  const name3 = "naveen";
+  const job3 = "SAP";
+  const place3 = "Madurai";
+
   return (
     <>
       <h1>hello world</h1>
-      <Greeting />
+      <Destructuring name={name1} job={job1} place={place1} />
+      <Destructuring name={name2} job={job2} place={place2} />
+      <Destructuring name={name3} job={job3} place={place3} />
+      
+      <Greeting name={name} second={job1} />
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio in
         consequatur eius, laboriosam labore molestias similique debitis cumque
         ex reprehenderit, ducimus nulla quam itaque, fugiat voluptatibus soluta
         quisquam rerum corrupti.
       </p>
-      <Greeting />
-      <Greeting />
-      <Greeting />
-      <Greeting />
-      <Greeting />
     </>
   );
 }

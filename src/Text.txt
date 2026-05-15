@@ -1,0 +1,8 @@
+15/5/2026
+
+## Props
+ 
+    Props is nothing but drilling data from parent component to child component.
+
+            Declearing a Props
+            Destructuring  Props

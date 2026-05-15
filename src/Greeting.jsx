@@ -1,9 +1,12 @@
 import React from "react";
 
-export default function Greeting() {
+export default function Greeting(props) {
   return (
     <div>
-      <h2>Greeting....!</h2>
+      {/* Declearing a Props */}
+      <h2>
+        Greeting....!---{props.name} is {props.second}
+      </h2>
       <h2>Greeting....!2</h2>
       <h2>Greeting....!3</h2>
       <h2>Greeting....!4</h2>
