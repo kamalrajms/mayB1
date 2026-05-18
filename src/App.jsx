@@ -1,6 +1,11 @@
 import React from "react";
 import Greeting from "./Greeting";
 import Destructuring from "./Destructuring";
+import ExternalStyle from "./ExternalStyle";
+import ModuleStyle from "./ModuleStyle";
+import ObjectStyle from "./ObjectStyle";
+import Conditional from "./Component/Conditional";
+import ListRendering from "./Component/ListRendering";
 
 export default function App() {
   const name1 = "Chandru";
@@ -17,11 +22,18 @@ export default function App() {
 
   return (
     <>
-      <h1>hello world</h1>
+      <ListRendering />
+      <Conditional />
+      <ObjectStyle />
+      <ModuleStyle />
+      <ExternalStyle />
+      <h1 style={{ padding: "20px", backgroundColor: "red", color: "#fff" }}>
+        hello world
+      </h1>
       <Destructuring name={name1} job={job1} place={place1} />
       <Destructuring name={name2} job={job2} place={place2} />
       <Destructuring name={name3} job={job3} place={place3} />
-      
+
       <Greeting name={name} second={job1} />
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio in

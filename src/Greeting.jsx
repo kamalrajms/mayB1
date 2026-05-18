@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Greeting(props) {
   return (
-    <div>
+    <div className="greeting">
       {/* Declearing a Props */}
       <h2>
         Greeting....!---{props.name} is {props.second}

@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Destructuring({ name, job, place }) {
   return (
-    <div>
+    <div className="destructuring">
       {/* Destructuring */}
       <h3>name:{name}</h3>
       <h3>job:{job}</h3>

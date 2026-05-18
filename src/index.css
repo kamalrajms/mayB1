@@ -1,0 +1,15 @@
+.destructuring {
+  padding: 30px;
+  background-color: green;
+}
+.greeting {
+  padding: 50px;
+  background-color: blueviolet;
+}
+.external {
+  margin: 400px;
+}
+
+.modulestyle {
+  margin: 500px;
+}

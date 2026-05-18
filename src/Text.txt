@@ -1,3 +1,38 @@
+14/05/2026
+
+## react intro
+
+    What is React?
+
+    1) React is a JavaScript library (not a framework) developed by Facebook (Meta) for building user interfaces (UIs), especially Single Page Applications (SPAs).
+
+    2) It helps developers build reusable UI components that update efficiently when data changes.
+
+    Instead of reloading a whole webpage when something changes, React updates only the parts of the UI that need to change.
+
+    -------
+    Why do we need React?
+
+	It makes UI development faster, cleaner, and more efficient.
+
+	Provides a better user experience with smooth updates without page reloads.
+
+
+    ## must need to install node.js
+ 
+## procedure to initiate project
+
+    step 1 : npm create vite@latest [project_name]
+    step 2 : select react
+    step 3 : select javascript+ react compailer
+    step 4 : npm install                // install node module packages
+    step 5 : npm run dev 
+
+    if you want to re-run your project mean 
+        npm run dev
+
+
+
 15/5/2026
 
 ## Props
@@ -6,3 +41,36 @@
 
             Declearing a Props
             Destructuring  Props
+
+18/5/2026
+
+## styleing in react
+
+        Global styleing --- app.css and index.css are called as global way of styleing. 
+        External styleing --- to create a seperate css file for  a component.
+        module styleing --- we need to add the css file name as eg: filename.module.css
+        inline styleing --- for inline styleing we need to call [style] attribute with  {{padding:"20px"}}.
+        object styleing --- we need to declear the styleing properties in objject way it self.
+
+
+## Conditional rendering
+
+    Conditional renderingmeans showing or hiding parts of UI Based on some condition. (state,props...)
+
+            ternary operator     {condition?true:false}
+            Logical  operator       &&   ||   !
+
+## list rendering
+
+    rendering multiple items dynamically using .map()
+
+
+    array=[1,2,3,4]
+
+    array.map((a)=>(
+            a*2
+        ))
+
+        o/p
+
+            new array=[2,4,6,8]
