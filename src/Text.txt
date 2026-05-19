@@ -74,3 +74,24 @@
         o/p
 
             new array=[2,4,6,8]
+
+19/05/2026
+
+## usestate()
+
+    Usestate is a react hook that allows you to add state (data that can changes over time)
+    to a functional component.
+
+    Normally, in js functions, variables disappear after the function runs.but with usestate, 
+    react remembers variables between re-renders.
+
+    syntax:
+
+    const[state,setState]=usestate(initialValue)
+
+    const [count,setCount]=usestate(0)
+
+    state-- the current value of the variable.
+    setState --- a function that update the state.
+    initialValue-- the starting value  of the  state .
+

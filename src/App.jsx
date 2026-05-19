@@ -6,6 +6,9 @@ import ModuleStyle from "./ModuleStyle";
 import ObjectStyle from "./ObjectStyle";
 import Conditional from "./Component/Conditional";
 import ListRendering from "./Component/ListRendering";
+import UseStateCount from "./Component/UseStateCount";
+import DarkMood from "./Component/DarkMood";
+import Field from "./Component/Field";
 
 export default function App() {
   const name1 = "Chandru";
@@ -22,6 +25,9 @@ export default function App() {
 
   return (
     <>
+    <Field/>
+    <DarkMood/>
+    <UseStateCount/>
       <ListRendering />
       <Conditional />
       <ObjectStyle />
