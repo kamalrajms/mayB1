@@ -9,6 +9,8 @@ import ListRendering from "./Component/ListRendering";
 import UseStateCount from "./Component/UseStateCount";
 import DarkMood from "./Component/DarkMood";
 import Field from "./Component/Field";
+import RegForm from "./Component/RegForm";
+import ConditionalForm from "./Component/ConditionalForm";
 
 export default function App() {
   const name1 = "Chandru";
@@ -25,9 +27,11 @@ export default function App() {
 
   return (
     <>
-    <Field/>
-    <DarkMood/>
-    <UseStateCount/>
+    <ConditionalForm/>
+      <RegForm />
+      <Field />
+      <DarkMood />
+      <UseStateCount />
       <ListRendering />
       <Conditional />
       <ObjectStyle />
