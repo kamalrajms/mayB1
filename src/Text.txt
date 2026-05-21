@@ -95,3 +95,26 @@
     setState --- a function that update the state.
     initialValue-- the starting value  of the  state .
 
+21/05/2026
+
+## useEffect()
+
+    In React ,useEffect is a hook that lets you perform side useEffect
+    in a functional component.
+
+    Side effect are task that happens outside the normal react rendering 
+    process like:
+
+        Fetching data from an API.
+        Upadting the Browser DOm manually.
+        Starting /topping timers.
+
+
+    syntax:
+
+        useEffect(()=>{
+            //code...
+        },[dependency 1,dependency 2,......])
+
+    []--- if the dependency is empty means it will run 
+    only once at the begining.

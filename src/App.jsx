@@ -11,6 +11,10 @@ import DarkMood from "./Component/DarkMood";
 import Field from "./Component/Field";
 import RegForm from "./Component/RegForm";
 import ConditionalForm from "./Component/ConditionalForm";
+import UseEffectHook from "./Component/UseEffectHook";
+import Timer from "./Component/Timer";
+import StopWatch from "./Component/StopWatch";
+import UseEffectAPI from "./Component/UseEffectAPI";
 
 export default function App() {
   const name1 = "Chandru";
@@ -27,7 +31,11 @@ export default function App() {
 
   return (
     <>
-    <ConditionalForm/>
+      <UseEffectAPI />
+      <StopWatch />
+      <Timer />
+      <UseEffectHook />
+      <ConditionalForm />
       <RegForm />
       <Field />
       <DarkMood />
