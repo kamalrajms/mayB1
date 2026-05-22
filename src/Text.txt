@@ -118,3 +118,29 @@
 
     []--- if the dependency is empty means it will run 
     only once at the begining.
+
+
+
+22/05/2026
+
+## useRef() 
+
+    useRef is a  react hook that gives you a box  (.current) you can store anythinng in
+    - like num,srting,object,function,even DOM elements.
+
+    That value persists b/w renders.
+
+    Updating it does not cause your component to re-render.
+
+    {current:value}
+
+
+## useContext()
+
+    Passing data from a parent component down to deeply nested child component is annoying.
+    Normally , you'd have to pass props manually through each level (called  props drilling).
+    useContext lets you skip all the middle component and share data directly.
+
+            create  a  context
+            Provide a value
+            Consume  the  value.

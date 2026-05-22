@@ -15,6 +15,8 @@ import UseEffectHook from "./Component/UseEffectHook";
 import Timer from "./Component/Timer";
 import StopWatch from "./Component/StopWatch";
 import UseEffectAPI from "./Component/UseEffectAPI";
+import UseRefHook from "./Component/UseRefHook";
+import First from "./Context/First";
 
 export default function App() {
   const name1 = "Chandru";
@@ -31,6 +33,11 @@ export default function App() {
 
   return (
     <>
+      <div style={{ padding: "20px", border: "2px solid #333" }}>
+        <h2>App component--{name1}</h2>
+        <First name1={name1}/>
+      </div>
+      <UseRefHook />
       <UseEffectAPI />
       <StopWatch />
       <Timer />
