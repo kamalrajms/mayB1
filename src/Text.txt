@@ -141,6 +141,39 @@
     Normally , you'd have to pass props manually through each level (called  props drilling).
     useContext lets you skip all the middle component and share data directly.
 
-            create  a  context
-            Provide a value
+            create  a  context.
+            Provide a value.
             Consume  the  value.
+
+## TYPES of Domain
+
+    .com--- Commercial
+    .org--- organization
+    .net--- Network
+    .edu--- education
+    .gov--- Government
+    .biz---bisness
+    .info--- information
+    .mil---Military
+    .in--- india
+    .co--- company
+
+## sub Domain
+
+        structure:  subDomain.domain.com
+
+        eg:     stackly.com
+
+                helpCenter.stackly.com
+
+## UseReducer ()
+
+
+    syntax:
+
+        const[state,dispatch]=UseReducer(reducerFunction,initialState)
+
+        state-- current state (like usestate value)
+        dispatch(action)-- a function to tell the reducer what to do
+        reducerFunction(action,state)-- the  logic that return  a new state
+        initialState-- starting value

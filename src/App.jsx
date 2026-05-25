@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useContext, createContext, useState } from "react";
 import Greeting from "./Greeting";
 import Destructuring from "./Destructuring";
 import ExternalStyle from "./ExternalStyle";
@@ -17,6 +17,10 @@ import StopWatch from "./Component/StopWatch";
 import UseEffectAPI from "./Component/UseEffectAPI";
 import UseRefHook from "./Component/UseRefHook";
 import First from "./Context/First";
+import ContextForm from "./Context/ContextForm";
+import UseReducerHook from "./Component/UseReducerHook";
+
+export const Pass = createContext();
 
 export default function App() {
   const name1 = "Chandru";
@@ -31,11 +35,21 @@ export default function App() {
   const job3 = "SAP";
   const place3 = "Madurai";
 
+  const [mode, setMode] = useState("light");
+  const data = { name: "naveen" };
   return (
     <>
+    <UseReducerHook/>
+      <div style={{ padding: "20px", border: "2px solid #333" }}>
+        <Pass.Provider value={{mode, setMode,data}}>
+          <ContextForm />
+        </Pass.Provider>
+      </div>
       <div style={{ padding: "20px", border: "2px solid #333" }}>
         <h2>App component--{name1}</h2>
-        <First name1={name1}/>
+        <Pass.Provider value={name1}>
+          <First />
+        </Pass.Provider>
       </div>
       <UseRefHook />
       <UseEffectAPI />
