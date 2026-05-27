@@ -37,3 +37,18 @@
   background: #000;
   padding: 50px;
 }
+
+.header {
+  background-color: aqua;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.sub-header {
+  background-color: rgb(0, 255, 21);
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}

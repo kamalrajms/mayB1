@@ -166,8 +166,9 @@
 
                 helpCenter.stackly.com
 
-## UseReducer ()
+27/05/2026
 
+## UseReducer ()
 
     syntax:
 
@@ -177,3 +178,43 @@
         dispatch(action)-- a function to tell the reducer what to do
         reducerFunction(action,state)-- the  logic that return  a new state
         initialState-- starting value
+
+## Routing in react  and nested routing.
+
+    Routing means navigation b/w different pages in a web app without 
+    refreshing the browser .
+
+    In traditional websites ,clicking a link reloads the whole page.
+
+    In  react (SPA) , routing lets us changes the view without reloading.
+
+                Better Performance
+                Smooth user experiance
+                Control over navigation WITHOUT server reuest. 
+
+    commend:npm i react-router-dom
+
+    Structure of  routing:
+
+        <BrowserRouter> 
+            <Routes>
+                <Route path="/ we need to menstion an address path" elements={<component/>}/>
+                <Route path="/home" elements={<home/>}/>
+                <Route path="/about" elements={<About/>}/>
+            </Routes>
+        </BrowserRouter>
+
+
+        BrowserRouter:
+
+            it is the main Wrapper component for Routing in react app.
+            It enables using the browser's url [history url].
+            without this, routing will not work.
+
+        Routes
+            it contains alll the  <Route/> component.
+            It tell react Router which component to show  for which path.
+            Only one Route will match and render at a time
+
+        Route
+            Defines a specific  URL path and  which component should load for that path.
