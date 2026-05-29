@@ -218,3 +218,35 @@
 
         Route
             Defines a specific  URL path and  which component should load for that path.
+
+
+29/05/2026
+
+## useId()
+
+    useId (), is a react hook introduced in react 18.
+    It is used to generate  unique IDs that are consistent between server and clint.
+
+        syntex:
+
+            const id=useId()
+
+## useParam()
+
+    useParam is a hook Provide by  react router dom that returns an object containing keys/values pairs
+    of the dynamic parameters from the current URL.
+
+    These parameters are Defined in your route path using a colon (:) followed by a parameters name.
+
+    the colon (:) tells React router that id a dynamic parameters - not a literal path segment
+
+
+## useNavigate()
+
+    useNavigate is a hook Provided by react Router that return a function allowing you to 
+    Programmaticaly navigate to different routes or component in responsive to events like from
+    submission,buttons....or data fetching rsults.
+
+    syntax:
+
+        const navigate=useNavigate();

@@ -27,6 +27,7 @@ import Service from "./Routing/Service";
 import Contact from "./Routing/Contact";
 import WebDev from "./Routing/WebDev";
 import ApDev from "./Routing/ApDev";
+import BlogDetailes from "./Component/BlogDetailes";
 
 export const Pass = createContext();
 
@@ -113,6 +114,7 @@ export default function App() {
           </Route>
           <Route path="/" element={<Service />} />
           <Route path="/Contact" element={<Contact />} />
+          <Route path="/blogs/:id" element={<BlogDetailes/>}/>
         </Routes>
       </BrowserRouter>
     </>
