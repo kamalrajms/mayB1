@@ -250,3 +250,19 @@
     syntax:
 
         const navigate=useNavigate();
+
+02/06/2026
+
+## useSearchParam()
+
+    useSearchParam is a hook provided by react router used to read,access and 
+    update query parameter.(search parameters) in the  URL.
+
+    useSearchParam helps manage  URL query parameter dynamically in react Applications
+
+    syntax:
+
+        const[searchParam,setSearchParam]=useSearchParam();
+
+            searchParam= read value
+            setSearchParam= update the value
