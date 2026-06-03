@@ -266,3 +266,31 @@
 
             searchParam= read value
             setSearchParam= update the value
+
+3/06/2026
+
+## API integration
+
+    fetch,axios
+
+    commend:npm i axios
+
+
+    structure of axios
+
+        response={
+            status:200,
+            data:[{id:2},{id:2}....]
+            header:{...
+            }
+            ....
+        }
+
+## Custom hook
+
+    A custom hook is a reusable function in react that contains logic using hooks
+    (like usestate,useEffect...)
+
+    it allows you to share and reuse stateful logic b/w multiple component repeating code.
+
+    the name of a custom hook must start with [use],such as useFetch.js or useLocation.js
