@@ -294,3 +294,24 @@
     it allows you to share and reuse stateful logic b/w multiple component repeating code.
 
     the name of a custom hook must start with [use],such as useFetch.js or useLocation.js
+
+
+
+04/06/2026
+
+## CRUD operation
+                     request  methods
+    create data ----> post
+    Read data   ----> Get
+    Update data ----> Put
+    Delete data ----> Delete
+
+
+
+                            Http request     
+    Client[React App]   -------------------->     server
+                        <--------------------
+                            Http response {json}
+
+## Netlify
+
